@@ -3,9 +3,6 @@
 %}
 
 %option noyywrap
-// multiple line thakte pare {} er vitore
-// nijer function o call kora jay
-// CT te flex o thakbe
 %%
 [0-9]{1,10} { printf("INTEGER\n", yytext); }
 [+-]?[0-9]+(\.[0-9]+)?([eE][+-]?[0-9]+)? {printf("FLOATING\n");}

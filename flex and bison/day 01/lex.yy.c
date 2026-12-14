@@ -609,7 +609,7 @@ YY_DECL
 	register char *yy_cp, *yy_bp;
 	register int yy_act;
 
-#line 7 "task1.l"
+#line 6 "task1.l"
 
 #line 615 "lex.yy.c"
 
@@ -696,42 +696,42 @@ do_action:	/* This label is used only to access EOF actions. */
 
 case 1:
 YY_RULE_SETUP
-#line 8 "task1.l"
+#line 7 "task1.l"
 { printf("INTEGER\n", yytext); }
 	YY_BREAK
 case 2:
 YY_RULE_SETUP
-#line 9 "task1.l"
+#line 8 "task1.l"
 {printf("FLOATING\n");}
 	YY_BREAK
 case 3:
 YY_RULE_SETUP
-#line 10 "task1.l"
+#line 9 "task1.l"
 { printf("ID\n", yytext); }
 	YY_BREAK
 case 4:
 YY_RULE_SETUP
-#line 11 "task1.l"
+#line 10 "task1.l"
 { printf("PLUS-EQUAL\n"); }
 	YY_BREAK
 case 5:
 YY_RULE_SETUP
-#line 12 "task1.l"
+#line 11 "task1.l"
 { printf("PLUS\n"); }
 	YY_BREAK
 case 6:
 YY_RULE_SETUP
-#line 13 "task1.l"
+#line 12 "task1.l"
 { printf("MINUS\n"); }
 	YY_BREAK
 case 7:
 YY_RULE_SETUP
-#line 14 "task1.l"
+#line 13 "task1.l"
 { printf("UNRECOGNIZED\n"); } 
 	YY_BREAK
 case 8:
 YY_RULE_SETUP
-#line 16 "task1.l"
+#line 15 "task1.l"
 ECHO;
 	YY_BREAK
 #line 738 "lex.yy.c"
@@ -1620,7 +1620,7 @@ int main()
 	return 0;
 	}
 #endif
-#line 16 "task1.l"
+#line 15 "task1.l"
 
 
 int main(void) {
